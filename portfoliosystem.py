@@ -344,7 +344,7 @@ if __name__ == "__main__":
 
     # --- Build Portfolio ---
     print("\n[1] Creating portfolio and depositing cash...")
-    pf = Portfolio(owner="Kim Minjun")
+    pf = Portfolio(owner="Lee Eunkyo")
     pf.deposit(100_000)
 
     print("\n[2] Buying assets...")
